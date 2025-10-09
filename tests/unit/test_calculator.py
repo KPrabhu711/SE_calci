@@ -17,7 +17,11 @@ class TestBasicOperations:
         """Test subtracting positive numbers"""
         assert subtract(5, 3) == 2
         assert subtract(10, 4) == 6
-
+    
+    def test_subtract_negative_numbers(self):
+	"""Test subtracting negative numbers"""
+	assert subtract(-1,-1) == 0
+	assert subtract(-5,3) == -2
 class TestMultiplyDivideWithValidation:
     """Test multiplication and division with input validation."""
     
@@ -32,5 +36,4 @@ class TestMultiplyDivideWithValidation:
         """Test divide rejects non-numeric inputs."""
         with pytest.raises(TypeError, match="Division requires numeric inputs"):
             divide("10", 2)
-
 # TODO: Students will add TestMultiplyDivide class
